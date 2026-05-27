@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Meeting Minutes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>AI Meeting Minutes Generator</h1>
+
+<!-- Upload Section -->
+<div class="card">
+    <h2>Upload Meeting Audio</h2>
+    
+    <input type="file" id="audioFile">
+    <button onclick="uploadAudio()">Upload</button>
+
+    <p id="uploadStatus"></p>
+</div>
+
+
+<!-- Process Section -->
+<div class="card">
+
+    <h2>Generate Meeting Minutes</h2>
+
+    <input type="text" id="meetingId" placeholder="Enter Meeting ID">
+
+    <button onclick="processMeeting()">Generate Summary</button>
+
+</div>
+
+
+<!-- Output Section -->
+<div class="card">
+
+    <h2>Meeting Minutes</h2>
+
+    <pre id="summary"></pre>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

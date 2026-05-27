@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.python-version
+*.egg-info/
+dist/
+build/
+wheels/
+
+# Env
+.env
+.env.local
+*.local
+
+# Node / Vite
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs / runtime
+debug.log
+*.log
+temp/
+
+# graphify outputs and intermediates
+graphify-out/
+.graphify_*
+
+# uv lockfile is checked in by convention, but keep optional
+# uv.lock
